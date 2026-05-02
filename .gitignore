@@ -1,0 +1,43 @@
+# 敏感数据
+cookies.json
+config.json
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 构建产物
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+
+# 日志与临时文件
+btb_logs/
+tmp/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PyInstaller
+*.spec
+
+# 其他
+.DS_Store
+Thumbs.db
